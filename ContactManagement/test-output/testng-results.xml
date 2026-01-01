@@ -1,0 +1,1214 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="28" passed="19" failed="9" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-01T19:35:06 IST" name="Suite" finished-at="2026-01-01T19:40:27 IST" duration-ms="321646">
+    <groups>
+    </groups>
+    <test started-at="2026-01-01T19:35:06 IST" name="Test" finished-at="2026-01-01T19:40:27 IST" duration-ms="321646">
+      <class name="tests.LoginTest2">
+        <test-method is-config="true" signature="browserlaunch(java.lang.reflect.Method)[pri:0, instance:tests.LoginTest2@69f1a286]" started-at="2026-01-01T19:35:39 IST" name="browserlaunch" finished-at="2026-01-01T19:35:41 IST" duration-ms="2944" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void tests.LoginTest2.LoginTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserlaunch -->
+        <test-method signature="LoginTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.LoginTest2@69f1a286]" started-at="2026-01-01T19:35:41 IST" name="LoginTest" data-provider="LoginData" finished-at="2026-01-01T19:36:03 IST" duration-ms="22031" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[validcredentials]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[sana@gmail.com]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Sana@123]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Valid credentails : User is redirected to the contact list page.]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginTest -->
+        <test-method is-config="true" signature="closebrowser()[pri:0, instance:tests.LoginTest2@69f1a286]" started-at="2026-01-01T19:36:03 IST" name="closebrowser" finished-at="2026-01-01T19:36:04 IST" duration-ms="378" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closebrowser -->
+        <test-method is-config="true" signature="browserlaunch(java.lang.reflect.Method)[pri:0, instance:tests.LoginTest2@69f1a286]" started-at="2026-01-01T19:36:04 IST" name="browserlaunch" finished-at="2026-01-01T19:36:08 IST" duration-ms="3868" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void tests.LoginTest2.LoginTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserlaunch -->
+        <test-method signature="LoginTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.LoginTest2@69f1a286]" started-at="2026-01-01T19:36:08 IST" name="LoginTest" data-provider="LoginData" finished-at="2026-01-01T19:36:09 IST" duration-ms="1240" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[incorrectpassword]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[sana@gmail.com]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Sa@123]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[errormsg : An error message like "Incorrect email or password" is shown.]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginTest -->
+        <test-method is-config="true" signature="closebrowser()[pri:0, instance:tests.LoginTest2@69f1a286]" started-at="2026-01-01T19:36:09 IST" name="closebrowser" finished-at="2026-01-01T19:36:09 IST" duration-ms="347" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closebrowser -->
+        <test-method is-config="true" signature="browserlaunch(java.lang.reflect.Method)[pri:0, instance:tests.LoginTest2@69f1a286]" started-at="2026-01-01T19:36:09 IST" name="browserlaunch" finished-at="2026-01-01T19:36:12 IST" duration-ms="2927" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void tests.LoginTest2.LoginTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserlaunch -->
+        <test-method signature="LoginTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.LoginTest2@69f1a286]" started-at="2026-01-01T19:36:12 IST" name="LoginTest" data-provider="LoginData" finished-at="2026-01-01T19:36:13 IST" duration-ms="1107" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[emptyfield]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[errormsg : Validation error message]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginTest -->
+        <test-method is-config="true" signature="closebrowser()[pri:0, instance:tests.LoginTest2@69f1a286]" started-at="2026-01-01T19:36:13 IST" name="closebrowser" finished-at="2026-01-01T19:36:14 IST" duration-ms="284" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closebrowser -->
+        <test-method is-config="true" signature="browserlaunch(java.lang.reflect.Method)[pri:0, instance:tests.LoginTest2@69f1a286]" started-at="2026-01-01T19:36:14 IST" name="browserlaunch" finished-at="2026-01-01T19:36:17 IST" duration-ms="3118" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void tests.LoginTest2.LoginTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserlaunch -->
+        <test-method signature="LoginTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.LoginTest2@69f1a286]" started-at="2026-01-01T19:36:17 IST" name="LoginTest" data-provider="LoginData" finished-at="2026-01-01T19:36:18 IST" duration-ms="1145" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[invalidemail]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[sana@sana]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Sana@123]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[errormsg : Validation error message]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginTest -->
+        <test-method is-config="true" signature="closebrowser()[pri:0, instance:tests.LoginTest2@69f1a286]" started-at="2026-01-01T19:36:18 IST" name="closebrowser" finished-at="2026-01-01T19:36:18 IST" duration-ms="314" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closebrowser -->
+        <test-method is-config="true" signature="browserlaunch(java.lang.reflect.Method)[pri:0, instance:tests.LoginTest2@69f1a286]" started-at="2026-01-01T19:36:18 IST" name="browserlaunch" finished-at="2026-01-01T19:36:22 IST" duration-ms="3330" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void tests.LoginTest2.LoginTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserlaunch -->
+        <test-method signature="LoginTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.LoginTest2@69f1a286]" started-at="2026-01-01T19:36:22 IST" name="LoginTest" data-provider="LoginData" finished-at="2026-01-01T19:36:23 IST" duration-ms="1114" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[maskinput]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[*********]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[********]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[errormsg : Validation error message]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginTest -->
+        <test-method is-config="true" signature="closebrowser()[pri:0, instance:tests.LoginTest2@69f1a286]" started-at="2026-01-01T19:36:23 IST" name="closebrowser" finished-at="2026-01-01T19:36:23 IST" duration-ms="315" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closebrowser -->
+      </class> <!-- tests.LoginTest2 -->
+      <class name="tests.SignUpTest2">
+        <test-method is-config="true" signature="initiateExtentReport()[pri:0, instance:tests.SignUpTest2@7393222f]" started-at="2026-01-01T19:35:06 IST" name="initiateExtentReport" finished-at="2026-01-01T19:35:06 IST" duration-ms="15" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initiateExtentReport -->
+        <test-method is-config="true" signature="browserlaunch(java.lang.reflect.Method)[pri:0, instance:tests.SignUpTest2@7393222f]" started-at="2026-01-01T19:35:07 IST" name="browserlaunch" finished-at="2026-01-01T19:35:11 IST" duration-ms="3943" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void tests.SignUpTest2.SignupTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserlaunch -->
+        <test-method signature="SignupTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.SignUpTest2@7393222f]" started-at="2026-01-01T19:35:11 IST" name="SignupTest" data-provider="SignUpData" finished-at="2026-01-01T19:35:14 IST" duration-ms="2795" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[validinputs]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Siddarth]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[test]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[sidda@gmail.com]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[Sidda@123]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[Signup success]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SignupTest -->
+        <test-method is-config="true" signature="closebrowser()[pri:0, instance:tests.SignUpTest2@7393222f]" started-at="2026-01-01T19:35:14 IST" name="closebrowser" finished-at="2026-01-01T19:35:14 IST" duration-ms="261" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closebrowser -->
+        <test-method is-config="true" signature="browserlaunch(java.lang.reflect.Method)[pri:0, instance:tests.SignUpTest2@7393222f]" started-at="2026-01-01T19:35:14 IST" name="browserlaunch" finished-at="2026-01-01T19:35:17 IST" duration-ms="2990" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void tests.SignUpTest2.SignupTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserlaunch -->
+        <test-method signature="SignupTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.SignUpTest2@7393222f]" started-at="2026-01-01T19:35:17 IST" name="SignupTest" data-provider="SignUpData" finished-at="2026-01-01T19:35:19 IST" duration-ms="2505" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[useralreadyexist]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Sanath]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[test]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[sana@gmail.com]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[Sana@123]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[errormessage]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SignupTest -->
+        <test-method is-config="true" signature="closebrowser()[pri:0, instance:tests.SignUpTest2@7393222f]" started-at="2026-01-01T19:35:19 IST" name="closebrowser" finished-at="2026-01-01T19:35:20 IST" duration-ms="230" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closebrowser -->
+        <test-method is-config="true" signature="browserlaunch(java.lang.reflect.Method)[pri:0, instance:tests.SignUpTest2@7393222f]" started-at="2026-01-01T19:35:20 IST" name="browserlaunch" finished-at="2026-01-01T19:35:23 IST" duration-ms="3023" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void tests.SignUpTest2.SignupTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserlaunch -->
+        <test-method signature="SignupTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.SignUpTest2@7393222f]" started-at="2026-01-01T19:35:23 IST" name="SignupTest" data-provider="SignUpData" finished-at="2026-01-01T19:35:26 IST" duration-ms="3032" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[blankfield]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[""]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[""]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[""]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[""]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[errormessage]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SignupTest -->
+        <test-method is-config="true" signature="closebrowser()[pri:0, instance:tests.SignUpTest2@7393222f]" started-at="2026-01-01T19:35:26 IST" name="closebrowser" finished-at="2026-01-01T19:35:26 IST" duration-ms="417" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closebrowser -->
+        <test-method is-config="true" signature="browserlaunch(java.lang.reflect.Method)[pri:0, instance:tests.SignUpTest2@7393222f]" started-at="2026-01-01T19:35:26 IST" name="browserlaunch" finished-at="2026-01-01T19:35:29 IST" duration-ms="3158" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void tests.SignUpTest2.SignupTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserlaunch -->
+        <test-method signature="SignupTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.SignUpTest2@7393222f]" started-at="2026-01-01T19:35:29 IST" name="SignupTest" data-provider="SignUpData" finished-at="2026-01-01T19:35:32 IST" duration-ms="2396" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[confirmpasswordvalidation]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Siddarth]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[test]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[sidda@gmail.com]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[Sidda@123]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[errormessage]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SignupTest -->
+        <test-method is-config="true" signature="closebrowser()[pri:0, instance:tests.SignUpTest2@7393222f]" started-at="2026-01-01T19:35:32 IST" name="closebrowser" finished-at="2026-01-01T19:35:32 IST" duration-ms="342" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closebrowser -->
+        <test-method is-config="true" signature="browserlaunch(java.lang.reflect.Method)[pri:0, instance:tests.SignUpTest2@7393222f]" started-at="2026-01-01T19:35:32 IST" name="browserlaunch" finished-at="2026-01-01T19:35:35 IST" duration-ms="3180" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void tests.SignUpTest2.SignupTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserlaunch -->
+        <test-method signature="SignupTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.SignUpTest2@7393222f]" started-at="2026-01-01T19:35:35 IST" name="SignupTest" data-provider="SignUpData" finished-at="2026-01-01T19:35:38 IST" duration-ms="2529" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[emailvalidation]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Siddarth]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[test]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[sidda@gmail]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[Sidda@123]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[errormessage]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SignupTest -->
+        <test-method is-config="true" signature="closebrowser()[pri:0, instance:tests.SignUpTest2@7393222f]" started-at="2026-01-01T19:35:38 IST" name="closebrowser" finished-at="2026-01-01T19:35:38 IST" duration-ms="329" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closebrowser -->
+        <test-method is-config="true" signature="closeReport()[pri:0, instance:tests.SignUpTest2@7393222f]" started-at="2026-01-01T19:40:27 IST" name="closeReport" finished-at="2026-01-01T19:40:28 IST" duration-ms="407" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeReport -->
+      </class> <!-- tests.SignUpTest2 -->
+      <class name="tests.UIAndResponsivenessTest">
+        <test-method is-config="true" signature="browserlaunch(java.lang.reflect.Method)[pri:0, instance:tests.UIAndResponsivenessTest@1e8b7643]" started-at="2026-01-01T19:40:11 IST" name="browserlaunch" finished-at="2026-01-01T19:40:14 IST" duration-ms="2948" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void tests.UIAndResponsivenessTest.verifyAlignmentOfFieldsOnAddContactForm()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserlaunch -->
+        <test-method signature="verifyAlignmentOfFieldsOnAddContactForm()[pri:1, instance:tests.UIAndResponsivenessTest@1e8b7643]" started-at="2026-01-01T19:40:14 IST" name="verifyAlignmentOfFieldsOnAddContactForm" finished-at="2026-01-01T19:40:18 IST" duration-ms="4257" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Fields are not properly aligned! expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Fields are not properly aligned! expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at tests.UIAndResponsivenessTest.verifyAlignmentOfFieldsOnAddContactForm(UIAndResponsivenessTest.java:29)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAlignmentOfFieldsOnAddContactForm -->
+        <test-method is-config="true" signature="closebrowser()[pri:0, instance:tests.UIAndResponsivenessTest@1e8b7643]" started-at="2026-01-01T19:40:18 IST" name="closebrowser" finished-at="2026-01-01T19:40:18 IST" duration-ms="299" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closebrowser -->
+        <test-method is-config="true" signature="browserlaunch(java.lang.reflect.Method)[pri:0, instance:tests.UIAndResponsivenessTest@1e8b7643]" started-at="2026-01-01T19:40:18 IST" name="browserlaunch" finished-at="2026-01-01T19:40:21 IST" duration-ms="3193" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void tests.UIAndResponsivenessTest.verifyToastOrSuccessMessageOnAddContact()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserlaunch -->
+        <test-method signature="verifyToastOrSuccessMessageOnAddContact()[pri:2, instance:tests.UIAndResponsivenessTest@1e8b7643]" started-at="2026-01-01T19:40:21 IST" name="verifyToastOrSuccessMessageOnAddContact" finished-at="2026-01-01T19:40:27 IST" duration-ms="5487" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyToastOrSuccessMessageOnAddContact -->
+        <test-method is-config="true" signature="closebrowser()[pri:0, instance:tests.UIAndResponsivenessTest@1e8b7643]" started-at="2026-01-01T19:40:27 IST" name="closebrowser" finished-at="2026-01-01T19:40:27 IST" duration-ms="423" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closebrowser -->
+      </class> <!-- tests.UIAndResponsivenessTest -->
+      <class name="tests.AddContactTest">
+        <test-method is-config="true" signature="browserlaunch(java.lang.reflect.Method)[pri:0, instance:tests.AddContactTest@7922d892]" started-at="2026-01-01T19:36:23 IST" name="browserlaunch" finished-at="2026-01-01T19:36:26 IST" duration-ms="3488" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void tests.AddContactTest.validdetails() throws java.lang.InterruptedException]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserlaunch -->
+        <test-method signature="validdetails()[pri:1, instance:tests.AddContactTest@7922d892]" started-at="2026-01-01T19:36:26 IST" name="validdetails" finished-at="2026-01-01T19:36:52 IST" duration-ms="25296" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validdetails -->
+        <test-method is-config="true" signature="closebrowser()[pri:0, instance:tests.AddContactTest@7922d892]" started-at="2026-01-01T19:36:52 IST" name="closebrowser" finished-at="2026-01-01T19:36:52 IST" duration-ms="407" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closebrowser -->
+        <test-method is-config="true" signature="browserlaunch(java.lang.reflect.Method)[pri:0, instance:tests.AddContactTest@7922d892]" started-at="2026-01-01T19:36:52 IST" name="browserlaunch" finished-at="2026-01-01T19:36:56 IST" duration-ms="3435" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void tests.AddContactTest.missingrequiredfield() throws java.lang.InterruptedException]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserlaunch -->
+        <test-method signature="missingrequiredfield()[pri:2, instance:tests.AddContactTest@7922d892]" started-at="2026-01-01T19:36:56 IST" name="missingrequiredfield" finished-at="2026-01-01T19:37:01 IST" duration-ms="5278" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- missingrequiredfield -->
+        <test-method is-config="true" signature="closebrowser()[pri:0, instance:tests.AddContactTest@7922d892]" started-at="2026-01-01T19:37:01 IST" name="closebrowser" finished-at="2026-01-01T19:37:01 IST" duration-ms="417" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closebrowser -->
+        <test-method is-config="true" signature="browserlaunch(java.lang.reflect.Method)[pri:0, instance:tests.AddContactTest@7922d892]" started-at="2026-01-01T19:37:01 IST" name="browserlaunch" finished-at="2026-01-01T19:37:05 IST" duration-ms="3243" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void tests.AddContactTest.Alphanumaricinphonefield() throws java.lang.InterruptedException]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserlaunch -->
+        <test-method signature="Alphanumaricinphonefield()[pri:3, instance:tests.AddContactTest@7922d892]" started-at="2026-01-01T19:37:05 IST" name="Alphanumaricinphonefield" finished-at="2026-01-01T19:37:10 IST" duration-ms="5323" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Alphanumaricinphonefield -->
+        <test-method is-config="true" signature="closebrowser()[pri:0, instance:tests.AddContactTest@7922d892]" started-at="2026-01-01T19:37:10 IST" name="closebrowser" finished-at="2026-01-01T19:37:10 IST" duration-ms="436" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closebrowser -->
+        <test-method is-config="true" signature="browserlaunch(java.lang.reflect.Method)[pri:0, instance:tests.AddContactTest@7922d892]" started-at="2026-01-01T19:37:10 IST" name="browserlaunch" finished-at="2026-01-01T19:37:13 IST" duration-ms="3039" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void tests.AddContactTest.Duplicatecontactdetails() throws java.lang.InterruptedException]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserlaunch -->
+        <test-method signature="Duplicatecontactdetails()[pri:4, instance:tests.AddContactTest@7922d892]" started-at="2026-01-01T19:37:13 IST" name="Duplicatecontactdetails" finished-at="2026-01-01T19:37:49 IST" duration-ms="35618" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Expected error message, but none was displayed! expected object to not be null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Expected error message, but none was displayed! expected object to not be null
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.assertNotNull(Assert.java:1496)
+at tests.AddContactTest.Duplicatecontactdetails(AddContactTest.java:251)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Duplicatecontactdetails -->
+        <test-method is-config="true" signature="closebrowser()[pri:0, instance:tests.AddContactTest@7922d892]" started-at="2026-01-01T19:37:49 IST" name="closebrowser" finished-at="2026-01-01T19:37:49 IST" duration-ms="436" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closebrowser -->
+        <test-method is-config="true" signature="browserlaunch(java.lang.reflect.Method)[pri:0, instance:tests.AddContactTest@7922d892]" started-at="2026-01-01T19:37:49 IST" name="browserlaunch" finished-at="2026-01-01T19:37:53 IST" duration-ms="3465" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void tests.AddContactTest.Formshouldresetfornewentry() throws java.lang.InterruptedException]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserlaunch -->
+        <test-method signature="Formshouldresetfornewentry()[pri:5, instance:tests.AddContactTest@7922d892]" started-at="2026-01-01T19:37:53 IST" name="Formshouldresetfornewentry" finished-at="2026-01-01T19:37:58 IST" duration-ms="4728" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Form is not cleared ! expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Form is not cleared ! expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at tests.AddContactTest.Formshouldresetfornewentry(AddContactTest.java:311)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Formshouldresetfornewentry -->
+        <test-method is-config="true" signature="closebrowser()[pri:0, instance:tests.AddContactTest@7922d892]" started-at="2026-01-01T19:37:58 IST" name="closebrowser" finished-at="2026-01-01T19:38:00 IST" duration-ms="1898" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closebrowser -->
+      </class> <!-- tests.AddContactTest -->
+      <class name="tests.EditContactTest">
+        <test-method is-config="true" signature="browserlaunch(java.lang.reflect.Method)[pri:0, instance:tests.EditContactTest@457c9034]" started-at="2026-01-01T19:38:00 IST" name="browserlaunch" finished-at="2026-01-01T19:38:03 IST" duration-ms="3007" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void tests.EditContactTest.EditEmailAndPhone() throws java.lang.InterruptedException]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserlaunch -->
+        <test-method signature="EditEmailAndPhone()[pri:1, instance:tests.EditContactTest@457c9034]" started-at="2026-01-01T19:38:03 IST" name="EditEmailAndPhone" finished-at="2026-01-01T19:38:08 IST" duration-ms="5635" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[edited new email not updated expected [sana123@gmail.com] but found [delete1@gmail.comsana123@gmail.com]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: edited new email not updated expected [sana123@gmail.com] but found [delete1@gmail.comsana123@gmail.com]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:656)
+at tests.EditContactTest.EditEmailAndPhone(EditContactTest.java:57)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- EditEmailAndPhone -->
+        <test-method is-config="true" signature="closebrowser()[pri:0, instance:tests.EditContactTest@457c9034]" started-at="2026-01-01T19:38:08 IST" name="closebrowser" finished-at="2026-01-01T19:38:08 IST" duration-ms="262" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closebrowser -->
+        <test-method is-config="true" signature="browserlaunch(java.lang.reflect.Method)[pri:0, instance:tests.EditContactTest@457c9034]" started-at="2026-01-01T19:38:08 IST" name="browserlaunch" finished-at="2026-01-01T19:38:12 IST" duration-ms="3103" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void tests.EditContactTest.Removelastnameduringedit()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserlaunch -->
+        <test-method signature="Removelastnameduringedit()[pri:2, instance:tests.EditContactTest@457c9034]" started-at="2026-01-01T19:38:12 IST" name="Removelastnameduringedit" finished-at="2026-01-01T19:38:27 IST" duration-ms="15349" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[error message not found expected object to not be null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: error message not found expected object to not be null
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.assertNotNull(Assert.java:1496)
+at tests.EditContactTest.Removelastnameduringedit(EditContactTest.java:86)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Removelastnameduringedit -->
+        <test-method is-config="true" signature="closebrowser()[pri:0, instance:tests.EditContactTest@457c9034]" started-at="2026-01-01T19:38:27 IST" name="closebrowser" finished-at="2026-01-01T19:38:27 IST" duration-ms="446" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closebrowser -->
+      </class> <!-- tests.EditContactTest -->
+      <class name="tests.InputValidationAndSecurityTest">
+        <test-method is-config="true" signature="browserlaunch(java.lang.reflect.Method)[pri:0, instance:tests.InputValidationAndSecurityTest@3f57bcad]" started-at="2026-01-01T19:39:57 IST" name="browserlaunch" finished-at="2026-01-01T19:40:01 IST" duration-ms="3110" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void tests.InputValidationAndSecurityTest.maxcharinfirstname()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserlaunch -->
+        <test-method signature="maxcharinfirstname()[pri:1, instance:tests.InputValidationAndSecurityTest@3f57bcad]" started-at="2026-01-01T19:40:01 IST" name="maxcharinfirstname" finished-at="2026-01-01T19:40:04 IST" duration-ms="3435" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- maxcharinfirstname -->
+        <test-method is-config="true" signature="closebrowser()[pri:0, instance:tests.InputValidationAndSecurityTest@3f57bcad]" started-at="2026-01-01T19:40:04 IST" name="closebrowser" finished-at="2026-01-01T19:40:04 IST" duration-ms="365" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closebrowser -->
+        <test-method is-config="true" signature="browserlaunch(java.lang.reflect.Method)[pri:0, instance:tests.InputValidationAndSecurityTest@3f57bcad]" started-at="2026-01-01T19:40:04 IST" name="browserlaunch" finished-at="2026-01-01T19:40:07 IST" duration-ms="3105" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void tests.InputValidationAndSecurityTest.verifyUnicodeAndEmojisInAddress()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserlaunch -->
+        <test-method signature="verifyUnicodeAndEmojisInAddress()[pri:2, instance:tests.InputValidationAndSecurityTest@3f57bcad]" started-at="2026-01-01T19:40:07 IST" name="verifyUnicodeAndEmojisInAddress" finished-at="2026-01-01T19:40:10 IST" duration-ms="2807" status="FAIL">
+          <exception class="org.openqa.selenium.WebDriverException">
+            <message>
+              <![CDATA[unknown error: msedgedriver only supports characters in the BMP
+  (Session info: MicrosoftEdge=143.0.3650.96)
+Build info: version: '4.37.0', revision: '3c1da1e342'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [c4272fbb9794653b9e89edacabcabab7, sendKeysToElement {id=f.1C15D88FB3646135B698937911A9E7A0.d.0925A6D99497B2C075CDF19DF6E28D70.e.24, value=[Ljava.lang.CharSequence;@4411a0fe}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 143.0.3650.96, fedcm:accounts: true, goog:processID: 25308, ms:edgeOptions: {debuggerAddress: localhost:59296}, msedge: {msedgedriverVersion: 143.0.3650.96 (d55fe85d0141..., userDataDir: C:\Users\Bhoomika\AppData\L...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59296/devtoo..., se:cdpVersion: 143.0.3650.96, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[EdgeDriver: MicrosoftEdge on windows (c4272fbb9794653b9e89edacabcabab7)] -> xpath: //input[@id='street1']]
+Session ID: c4272fbb9794653b9e89edacabcabab7]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.WebDriverException: unknown error: msedgedriver only supports characters in the BMP
+  (Session info: MicrosoftEdge=143.0.3650.96)
+Build info: version: '4.37.0', revision: '3c1da1e342'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [c4272fbb9794653b9e89edacabcabab7, sendKeysToElement {id=f.1C15D88FB3646135B698937911A9E7A0.d.0925A6D99497B2C075CDF19DF6E28D70.e.24, value=[Ljava.lang.CharSequence;@4411a0fe}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 143.0.3650.96, fedcm:accounts: true, goog:processID: 25308, ms:edgeOptions: {debuggerAddress: localhost:59296}, msedge: {msedgedriverVersion: 143.0.3650.96 (d55fe85d0141..., userDataDir: C:\Users\Bhoomika\AppData\L...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59296/devtoo..., se:cdpVersion: 143.0.3650.96, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[EdgeDriver: MicrosoftEdge on windows (c4272fbb9794653b9e89edacabcabab7)] -> xpath: //input[@id='street1']]
+Session ID: c4272fbb9794653b9e89edacabcabab7
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:501)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:485)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+at org.openqa.selenium.remote.RemoteWebElement.sendKeys(RemoteWebElement.java:110)
+at pages.InputValidationAndSecurity.etrstreetadd1(InputValidationAndSecurity.java:76)
+at tests.InputValidationAndSecurityTest.verifyUnicodeAndEmojisInAddress(InputValidationAndSecurityTest.java:63)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.WebDriverException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUnicodeAndEmojisInAddress -->
+        <test-method is-config="true" signature="closebrowser()[pri:0, instance:tests.InputValidationAndSecurityTest@3f57bcad]" started-at="2026-01-01T19:40:10 IST" name="closebrowser" finished-at="2026-01-01T19:40:11 IST" duration-ms="354" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closebrowser -->
+      </class> <!-- tests.InputValidationAndSecurityTest -->
+      <class name="tests.SessionAndNavigationTest">
+        <test-method is-config="true" signature="browserlaunch(java.lang.reflect.Method)[pri:0, instance:tests.SessionAndNavigationTest@50de186c]" started-at="2026-01-01T19:38:51 IST" name="browserlaunch" finished-at="2026-01-01T19:38:55 IST" duration-ms="3439" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void tests.SessionAndNavigationTest.logoutredirectTologinpage()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserlaunch -->
+        <test-method signature="logoutredirectTologinpage()[pri:1, instance:tests.SessionAndNavigationTest@50de186c]" started-at="2026-01-01T19:38:55 IST" name="logoutredirectTologinpage" finished-at="2026-01-01T19:38:59 IST" duration-ms="4598" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutredirectTologinpage -->
+        <test-method is-config="true" signature="closebrowser()[pri:0, instance:tests.SessionAndNavigationTest@50de186c]" started-at="2026-01-01T19:38:59 IST" name="closebrowser" finished-at="2026-01-01T19:39:00 IST" duration-ms="278" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closebrowser -->
+        <test-method is-config="true" signature="browserlaunch(java.lang.reflect.Method)[pri:0, instance:tests.SessionAndNavigationTest@50de186c]" started-at="2026-01-01T19:39:00 IST" name="browserlaunch" finished-at="2026-01-01T19:39:02 IST" duration-ms="2921" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void tests.SessionAndNavigationTest.refreshthebrowser() throws java.lang.InterruptedException]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserlaunch -->
+        <test-method signature="refreshthebrowser()[pri:2, instance:tests.SessionAndNavigationTest@50de186c]" started-at="2026-01-01T19:39:02 IST" name="refreshthebrowser" finished-at="2026-01-01T19:39:05 IST" duration-ms="2945" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- refreshthebrowser -->
+        <test-method is-config="true" signature="closebrowser()[pri:0, instance:tests.SessionAndNavigationTest@50de186c]" started-at="2026-01-01T19:39:05 IST" name="closebrowser" finished-at="2026-01-01T19:39:06 IST" duration-ms="344" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closebrowser -->
+        <test-method is-config="true" signature="browserlaunch(java.lang.reflect.Method)[pri:0, instance:tests.SessionAndNavigationTest@50de186c]" started-at="2026-01-01T19:39:06 IST" name="browserlaunch" finished-at="2026-01-01T19:39:09 IST" duration-ms="2967" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void tests.SessionAndNavigationTest.verifyLoginRequiredForContactList()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserlaunch -->
+        <test-method signature="verifyLoginRequiredForContactList()[pri:3, instance:tests.SessionAndNavigationTest@50de186c]" started-at="2026-01-01T19:39:09 IST" name="verifyLoginRequiredForContactList" finished-at="2026-01-01T19:39:30 IST" duration-ms="20906" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[User accessed contact list without login! expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: User accessed contact list without login! expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at tests.SessionAndNavigationTest.verifyLoginRequiredForContactList(SessionAndNavigationTest.java:88)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginRequiredForContactList -->
+        <test-method is-config="true" signature="closebrowser()[pri:0, instance:tests.SessionAndNavigationTest@50de186c]" started-at="2026-01-01T19:39:30 IST" name="closebrowser" finished-at="2026-01-01T19:39:30 IST" duration-ms="398" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closebrowser -->
+        <test-method is-config="true" signature="browserlaunch(java.lang.reflect.Method)[pri:0, instance:tests.SessionAndNavigationTest@50de186c]" started-at="2026-01-01T19:39:30 IST" name="browserlaunch" finished-at="2026-01-01T19:39:34 IST" duration-ms="3880" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void tests.SessionAndNavigationTest.verifyBackButtonAfterLogout()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserlaunch -->
+        <test-method signature="verifyBackButtonAfterLogout()[pri:4, instance:tests.SessionAndNavigationTest@50de186c]" started-at="2026-01-01T19:39:34 IST" name="verifyBackButtonAfterLogout" finished-at="2026-01-01T19:39:57 IST" duration-ms="23054" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[User was able to go back to contact list after logout! expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: User was able to go back to contact list after logout! expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at tests.SessionAndNavigationTest.verifyBackButtonAfterLogout(SessionAndNavigationTest.java:118)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyBackButtonAfterLogout -->
+        <test-method is-config="true" signature="closebrowser()[pri:0, instance:tests.SessionAndNavigationTest@50de186c]" started-at="2026-01-01T19:39:57 IST" name="closebrowser" finished-at="2026-01-01T19:39:57 IST" duration-ms="448" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closebrowser -->
+      </class> <!-- tests.SessionAndNavigationTest -->
+      <class name="tests.DeleteContactTest">
+        <test-method is-config="true" signature="browserlaunch(java.lang.reflect.Method)[pri:0, instance:tests.DeleteContactTest@345f69f3]" started-at="2026-01-01T19:38:27 IST" name="browserlaunch" finished-at="2026-01-01T19:38:30 IST" duration-ms="3026" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void tests.DeleteContactTest.Userclickdelete()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserlaunch -->
+        <test-method signature="Userclickdelete()[pri:1, instance:tests.DeleteContactTest@345f69f3]" started-at="2026-01-01T19:38:30 IST" name="Userclickdelete" finished-at="2026-01-01T19:38:35 IST" duration-ms="4248" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Userclickdelete -->
+        <test-method is-config="true" signature="closebrowser()[pri:0, instance:tests.DeleteContactTest@345f69f3]" started-at="2026-01-01T19:38:35 IST" name="closebrowser" finished-at="2026-01-01T19:38:35 IST" duration-ms="313" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closebrowser -->
+        <test-method is-config="true" signature="browserlaunch(java.lang.reflect.Method)[pri:0, instance:tests.DeleteContactTest@345f69f3]" started-at="2026-01-01T19:38:35 IST" name="browserlaunch" finished-at="2026-01-01T19:38:38 IST" duration-ms="3230" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void tests.DeleteContactTest.ConfirmationAlertappear()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserlaunch -->
+        <test-method signature="ConfirmationAlertappear()[pri:2, instance:tests.DeleteContactTest@345f69f3]" started-at="2026-01-01T19:38:38 IST" name="ConfirmationAlertappear" finished-at="2026-01-01T19:38:43 IST" duration-ms="4450" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ConfirmationAlertappear -->
+        <test-method is-config="true" signature="closebrowser()[pri:0, instance:tests.DeleteContactTest@345f69f3]" started-at="2026-01-01T19:38:43 IST" name="closebrowser" finished-at="2026-01-01T19:38:43 IST" duration-ms="313" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closebrowser -->
+        <test-method is-config="true" signature="browserlaunch(java.lang.reflect.Method)[pri:0, instance:tests.DeleteContactTest@345f69f3]" started-at="2026-01-01T19:38:43 IST" name="browserlaunch" finished-at="2026-01-01T19:38:46 IST" duration-ms="3235" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void tests.DeleteContactTest.Refreshpageafterdelete()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserlaunch -->
+        <test-method signature="Refreshpageafterdelete()[pri:3, instance:tests.DeleteContactTest@345f69f3]" started-at="2026-01-01T19:38:46 IST" name="Refreshpageafterdelete" finished-at="2026-01-01T19:38:51 IST" duration-ms="4677" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Deleted contact reappeared after refresh! expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Deleted contact reappeared after refresh! expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at tests.DeleteContactTest.Refreshpageafterdelete(DeleteContactTest.java:114)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Refreshpageafterdelete -->
+        <test-method is-config="true" signature="closebrowser()[pri:0, instance:tests.DeleteContactTest@345f69f3]" started-at="2026-01-01T19:38:51 IST" name="closebrowser" finished-at="2026-01-01T19:38:51 IST" duration-ms="330" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closebrowser -->
+      </class> <!-- tests.DeleteContactTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

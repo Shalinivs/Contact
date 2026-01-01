@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <listeners>
+    <listener class-name="utilities.ExtentListener"/>
+  </listeners>
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="tests.InputValidationAndSecurityTest">
+        <methods>
+          <include name="initiateExtentReport"/>
+          <include name="closeReport"/>
+          <include name="browserlaunch"/>
+          <include name="verifyUnicodeAndEmojisInAddress"/>
+          <include name="closebrowser"/>
+        </methods>
+      </class> <!-- tests.InputValidationAndSecurityTest -->
+      <class name="tests.SessionAndNavigationTest">
+        <methods>
+          <include name="initiateExtentReport"/>
+          <include name="closeReport"/>
+          <include name="verifyLoginRequiredForContactList"/>
+          <include name="browserlaunch"/>
+          <include name="verifyBackButtonAfterLogout"/>
+          <include name="closebrowser"/>
+        </methods>
+      </class> <!-- tests.SessionAndNavigationTest -->
+      <class name="tests.AddContactTest">
+        <methods>
+          <include name="initiateExtentReport"/>
+          <include name="closeReport"/>
+          <include name="browserlaunch"/>
+          <include name="Duplicatecontactdetails"/>
+          <include name="Formshouldresetfornewentry"/>
+          <include name="closebrowser"/>
+        </methods>
+      </class> <!-- tests.AddContactTest -->
+      <class name="tests.DeleteContactTest">
+        <methods>
+          <include name="initiateExtentReport"/>
+          <include name="closeReport"/>
+          <include name="browserlaunch"/>
+          <include name="Refreshpageafterdelete"/>
+          <include name="closebrowser"/>
+        </methods>
+      </class> <!-- tests.DeleteContactTest -->
+      <class name="tests.EditContactTest">
+        <methods>
+          <include name="initiateExtentReport"/>
+          <include name="closeReport"/>
+          <include name="browserlaunch"/>
+          <include name="Removelastnameduringedit"/>
+          <include name="closebrowser"/>
+          <include name="EditEmailAndPhone"/>
+        </methods>
+      </class> <!-- tests.EditContactTest -->
+      <class name="tests.UIAndResponsivenessTest">
+        <methods>
+          <include name="initiateExtentReport"/>
+          <include name="closeReport"/>
+          <include name="browserlaunch"/>
+          <include name="closebrowser"/>
+          <include name="verifyAlignmentOfFieldsOnAddContactForm"/>
+        </methods>
+      </class> <!-- tests.UIAndResponsivenessTest -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->

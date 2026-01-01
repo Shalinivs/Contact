@@ -1,0 +1,1299 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite, 9 failed tests</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-Suite" class="navigator-link">
+              <span class="suite-name border-failed">Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-Suite" class="navigator-link ">
+                    <span>C:\Users\Bhoomika\eclipse-workspace\ContactManagement\testng.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-Suite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-Suite" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">28 methods, 9 failed,   19 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-Suite" class="hide-methods failed suite-Suite"> (hide)</a> <!-- hide-methods failed suite-Suite -->
+                      <a href="#" panel-name="suite-Suite" class="show-methods failed suite-Suite"> (show)</a> <!-- show-methods failed suite-Suite -->
+                    </span>
+                    <div class="method-list-content failed suite-Suite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.AddContactTest" class="method navigator-link" hash-for-method="Duplicatecontactdetails">Duplicatecontactdetails</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.EditContactTest" class="method navigator-link" hash-for-method="EditEmailAndPhone">EditEmailAndPhone</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.AddContactTest" class="method navigator-link" hash-for-method="Formshouldresetfornewentry">Formshouldresetfornewentry</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.DeleteContactTest" class="method navigator-link" hash-for-method="Refreshpageafterdelete">Refreshpageafterdelete</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.EditContactTest" class="method navigator-link" hash-for-method="Removelastnameduringedit">Removelastnameduringedit</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.UIAndResponsivenessTest" class="method navigator-link" hash-for-method="verifyAlignmentOfFieldsOnAddContactForm">verifyAlignmentOfFieldsOnAddContactForm</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.SessionAndNavigationTest" class="method navigator-link" hash-for-method="verifyBackButtonAfterLogout">verifyBackButtonAfterLogout</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.SessionAndNavigationTest" class="method navigator-link" hash-for-method="verifyLoginRequiredForContactList">verifyLoginRequiredForContactList</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.InputValidationAndSecurityTest" class="method navigator-link" hash-for-method="verifyUnicodeAndEmojisInAddress">verifyUnicodeAndEmojisInAddress</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-Suite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-Suite" class="hide-methods passed suite-Suite"> (hide)</a> <!-- hide-methods passed suite-Suite -->
+                      <a href="#" panel-name="suite-Suite" class="show-methods passed suite-Suite"> (show)</a> <!-- show-methods passed suite-Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.AddContactTest" class="method navigator-link" hash-for-method="Alphanumaricinphonefield">Alphanumaricinphonefield</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.DeleteContactTest" class="method navigator-link" hash-for-method="ConfirmationAlertappear">ConfirmationAlertappear</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.LoginTest2" class="method navigator-link" hash-for-method="LoginTest(incorrectpassword, sana@gmail.com, Sa@123, errormsg : An error message like &quot;Incorrect email or pass...)">LoginTest(incorrectpassword, sana@gmail.com, Sa@123, errormsg : An error message like "Incorrect email or pass...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.LoginTest2" class="method navigator-link" hash-for-method="LoginTest(invalidemail, sana@sana, Sana@123, errormsg : Validation error message)">LoginTest(invalidemail, sana@sana, Sana@123, errormsg : Validation error message)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.LoginTest2" class="method navigator-link" hash-for-method="LoginTest(maskinput, *********, ********, errormsg : Validation error message)">LoginTest(maskinput, *********, ********, errormsg : Validation error message)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.LoginTest2" class="method navigator-link" hash-for-method="LoginTest(emptyfield, , , errormsg : Validation error message)">LoginTest(emptyfield, , , errormsg : Validation error message)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.LoginTest2" class="method navigator-link" hash-for-method="LoginTest(validcredentials, sana@gmail.com, Sana@123, Valid credentails : User is redirected to the contact li...)">LoginTest(validcredentials, sana@gmail.com, Sana@123, Valid credentails : User is redirected to the contact li...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.SignUpTest2" class="method navigator-link" hash-for-method="SignupTest(blankfield, &quot;&quot;, &quot;&quot;, &quot;&quot;, &quot;&quot;, errormessage)">SignupTest(blankfield, "", "", "", "", errormessage)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.SignUpTest2" class="method navigator-link" hash-for-method="SignupTest(emailvalidation, Siddarth, test, sidda@gmail, Sidda@123, errormessage)">SignupTest(emailvalidation, Siddarth, test, sidda@gmail, Sidda@123, errormessage)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.SignUpTest2" class="method navigator-link" hash-for-method="SignupTest(validinputs, Siddarth, test, sidda@gmail.com, Sidda@123, Signup success)">SignupTest(validinputs, Siddarth, test, sidda@gmail.com, Sidda@123, Signup success)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.SignUpTest2" class="method navigator-link" hash-for-method="SignupTest(confirmpasswordvalidation, Siddarth, test, sidda@gmail.com, Sidda@123, errormessage)">SignupTest(confirmpasswordvalidation, Siddarth, test, sidda@gmail.com, Sidda@123, errormessage)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.SignUpTest2" class="method navigator-link" hash-for-method="SignupTest(useralreadyexist, Sanath, test, sana@gmail.com, Sana@123, errormessage)">SignupTest(useralreadyexist, Sanath, test, sana@gmail.com, Sana@123, errormessage)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.DeleteContactTest" class="method navigator-link" hash-for-method="Userclickdelete">Userclickdelete</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.SessionAndNavigationTest" class="method navigator-link" hash-for-method="logoutredirectTologinpage">logoutredirectTologinpage</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.InputValidationAndSecurityTest" class="method navigator-link" hash-for-method="maxcharinfirstname">maxcharinfirstname</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.AddContactTest" class="method navigator-link" hash-for-method="missingrequiredfield">missingrequiredfield</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.SessionAndNavigationTest" class="method navigator-link" hash-for-method="refreshthebrowser">refreshthebrowser</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.AddContactTest" class="method navigator-link" hash-for-method="validdetails">validdetails</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="tests.UIAndResponsivenessTest" class="method navigator-link" hash-for-method="verifyToastOrSuccessMessageOnAddContact">verifyToastOrSuccessMessageOnAddContact</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-Suite" class="panel Suite">
+          <div class="suite-Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">tests.InputValidationAndSecurityTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyUnicodeAndEmojisInAddress">
+                  </a> <!-- verifyUnicodeAndEmojisInAddress -->
+                  <span class="method-name">verifyUnicodeAndEmojisInAddress</span>
+                  <div class="stack-trace">org.openqa.selenium.WebDriverException: unknown error: msedgedriver only supports characters in the BMP
+  (Session info: MicrosoftEdge=143.0.3650.96)
+Build info: version: &apos;4.37.0&apos;, revision: &apos;3c1da1e342&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;23&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [c4272fbb9794653b9e89edacabcabab7, sendKeysToElement {id=f.1C15D88FB3646135B698937911A9E7A0.d.0925A6D99497B2C075CDF19DF6E28D70.e.24, value=[Ljava.lang.CharSequence;@4411a0fe}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 143.0.3650.96, fedcm:accounts: true, goog:processID: 25308, ms:edgeOptions: {debuggerAddress: localhost:59296}, msedge: {msedgedriverVersion: 143.0.3650.96 (d55fe85d0141..., userDataDir: C:\Users\Bhoomika\AppData\L...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59296/devtoo..., se:cdpVersion: 143.0.3650.96, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[EdgeDriver: MicrosoftEdge on windows (c4272fbb9794653b9e89edacabcabab7)] -&gt; xpath: //input[@id=&apos;street1&apos;]]
+Session ID: c4272fbb9794653b9e89edacabcabab7
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.sendKeys(RemoteWebElement.java:110)
+	at pages.InputValidationAndSecurity.etrstreetadd1(InputValidationAndSecurity.java:76)
+	at tests.InputValidationAndSecurityTest.verifyUnicodeAndEmojisInAddress(InputValidationAndSecurityTest.java:63)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+... Removed 28 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-failed -->
+          <div class="suite-Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">tests.SessionAndNavigationTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyBackButtonAfterLogout">
+                  </a> <!-- verifyBackButtonAfterLogout -->
+                  <span class="method-name">verifyBackButtonAfterLogout</span>
+                  <div class="stack-trace">java.lang.AssertionError: User was able to go back to contact list after logout! expected [true] but found [false]
+	at tests.SessionAndNavigationTest.verifyBackButtonAfterLogout(SessionAndNavigationTest.java:118)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+... Removed 28 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyLoginRequiredForContactList">
+                  </a> <!-- verifyLoginRequiredForContactList -->
+                  <span class="method-name">verifyLoginRequiredForContactList</span>
+                  <div class="stack-trace">java.lang.AssertionError: User accessed contact list without login! expected [true] but found [false]
+	at tests.SessionAndNavigationTest.verifyLoginRequiredForContactList(SessionAndNavigationTest.java:88)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+... Removed 28 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-failed -->
+          <div class="suite-Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">tests.AddContactTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="Duplicatecontactdetails">
+                  </a> <!-- Duplicatecontactdetails -->
+                  <span class="method-name">Duplicatecontactdetails</span>
+                  <div class="stack-trace">java.lang.AssertionError: Expected error message, but none was displayed! expected object to not be null
+	at tests.AddContactTest.Duplicatecontactdetails(AddContactTest.java:251)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+... Removed 27 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="Formshouldresetfornewentry">
+                  </a> <!-- Formshouldresetfornewentry -->
+                  <span class="method-name">Formshouldresetfornewentry</span>
+                  <div class="stack-trace">java.lang.AssertionError: Form is not cleared ! expected [true] but found [false]
+	at tests.AddContactTest.Formshouldresetfornewentry(AddContactTest.java:311)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+... Removed 28 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-failed -->
+          <div class="suite-Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">tests.EditContactTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="EditEmailAndPhone">
+                  </a> <!-- EditEmailAndPhone -->
+                  <span class="method-name">EditEmailAndPhone</span>
+                  <div class="stack-trace">java.lang.AssertionError: edited new email not updated expected [sana123@gmail.com] but found [delete1@gmail.comsana123@gmail.com]
+	at tests.EditContactTest.EditEmailAndPhone(EditContactTest.java:57)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+... Removed 30 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="Removelastnameduringedit">
+                  </a> <!-- Removelastnameduringedit -->
+                  <span class="method-name">Removelastnameduringedit</span>
+                  <div class="stack-trace">java.lang.AssertionError: error message not found expected object to not be null
+	at tests.EditContactTest.Removelastnameduringedit(EditContactTest.java:86)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+... Removed 27 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-failed -->
+          <div class="suite-Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">tests.DeleteContactTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="Refreshpageafterdelete">
+                  </a> <!-- Refreshpageafterdelete -->
+                  <span class="method-name">Refreshpageafterdelete</span>
+                  <div class="stack-trace">java.lang.AssertionError: Deleted contact reappeared after refresh! expected [true] but found [false]
+	at tests.DeleteContactTest.Refreshpageafterdelete(DeleteContactTest.java:114)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+... Removed 28 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-failed -->
+          <div class="suite-Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">tests.UIAndResponsivenessTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyAlignmentOfFieldsOnAddContactForm">
+                  </a> <!-- verifyAlignmentOfFieldsOnAddContactForm -->
+                  <span class="method-name">verifyAlignmentOfFieldsOnAddContactForm</span>
+                  <div class="stack-trace">java.lang.AssertionError: Fields are not properly aligned! expected [true] but found [false]
+	at tests.UIAndResponsivenessTest.verifyAlignmentOfFieldsOnAddContactForm(UIAndResponsivenessTest.java:29)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+... Removed 28 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-failed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.InputValidationAndSecurityTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="maxcharinfirstname">
+                  </a> <!-- maxcharinfirstname -->
+                  <span class="method-name">maxcharinfirstname</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.SessionAndNavigationTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="logoutredirectTologinpage">
+                  </a> <!-- logoutredirectTologinpage -->
+                  <span class="method-name">logoutredirectTologinpage</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="refreshthebrowser">
+                  </a> <!-- refreshthebrowser -->
+                  <span class="method-name">refreshthebrowser</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.AddContactTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="Alphanumaricinphonefield">
+                  </a> <!-- Alphanumaricinphonefield -->
+                  <span class="method-name">Alphanumaricinphonefield</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="missingrequiredfield">
+                  </a> <!-- missingrequiredfield -->
+                  <span class="method-name">missingrequiredfield</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="validdetails">
+                  </a> <!-- validdetails -->
+                  <span class="method-name">validdetails</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.LoginTest2</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="LoginTest(incorrectpassword, sana@gmail.com, Sa@123, errormsg : An error message like &quot;Incorrect email or pass...)">
+                  </a> <!-- LoginTest(incorrectpassword, sana@gmail.com, Sa@123, errormsg : An error message like "Incorrect email or pass...) -->
+                  <span class="method-name">LoginTest</span>
+                  <span class="parameters">(incorrectpassword,sana@gmail.com,Sa@123,errormsg : An error message like "Incorrect email or password" is shown.)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="LoginTest(invalidemail, sana@sana, Sana@123, errormsg : Validation error message)">
+                  </a> <!-- LoginTest(invalidemail, sana@sana, Sana@123, errormsg : Validation error message) -->
+                  <span class="method-name">LoginTest</span>
+                  <span class="parameters">(invalidemail,sana@sana,Sana@123,errormsg : Validation error message)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="LoginTest(maskinput, *********, ********, errormsg : Validation error message)">
+                  </a> <!-- LoginTest(maskinput, *********, ********, errormsg : Validation error message) -->
+                  <span class="method-name">LoginTest</span>
+                  <span class="parameters">(maskinput,*********,********,errormsg : Validation error message)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="LoginTest(emptyfield, , , errormsg : Validation error message)">
+                  </a> <!-- LoginTest(emptyfield, , , errormsg : Validation error message) -->
+                  <span class="method-name">LoginTest</span>
+                  <span class="parameters">(emptyfield,,,errormsg : Validation error message)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="LoginTest(validcredentials, sana@gmail.com, Sana@123, Valid credentails : User is redirected to the contact li...)">
+                  </a> <!-- LoginTest(validcredentials, sana@gmail.com, Sana@123, Valid credentails : User is redirected to the contact li...) -->
+                  <span class="method-name">LoginTest</span>
+                  <span class="parameters">(validcredentials,sana@gmail.com,Sana@123,Valid credentails : User is redirected to the contact list page.)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.SignUpTest2</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="SignupTest(blankfield, &quot;&quot;, &quot;&quot;, &quot;&quot;, &quot;&quot;, errormessage)">
+                  </a> <!-- SignupTest(blankfield, "", "", "", "", errormessage) -->
+                  <span class="method-name">SignupTest</span>
+                  <span class="parameters">(blankfield,"","","","",errormessage)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="SignupTest(emailvalidation, Siddarth, test, sidda@gmail, Sidda@123, errormessage)">
+                  </a> <!-- SignupTest(emailvalidation, Siddarth, test, sidda@gmail, Sidda@123, errormessage) -->
+                  <span class="method-name">SignupTest</span>
+                  <span class="parameters">(emailvalidation,Siddarth,test,sidda@gmail,Sidda@123,errormessage)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="SignupTest(validinputs, Siddarth, test, sidda@gmail.com, Sidda@123, Signup success)">
+                  </a> <!-- SignupTest(validinputs, Siddarth, test, sidda@gmail.com, Sidda@123, Signup success) -->
+                  <span class="method-name">SignupTest</span>
+                  <span class="parameters">(validinputs,Siddarth,test,sidda@gmail.com,Sidda@123,Signup success)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="SignupTest(confirmpasswordvalidation, Siddarth, test, sidda@gmail.com, Sidda@123, errormessage)">
+                  </a> <!-- SignupTest(confirmpasswordvalidation, Siddarth, test, sidda@gmail.com, Sidda@123, errormessage) -->
+                  <span class="method-name">SignupTest</span>
+                  <span class="parameters">(confirmpasswordvalidation,Siddarth,test,sidda@gmail.com,Sidda@123,errormessage)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="SignupTest(useralreadyexist, Sanath, test, sana@gmail.com, Sana@123, errormessage)">
+                  </a> <!-- SignupTest(useralreadyexist, Sanath, test, sana@gmail.com, Sana@123, errormessage) -->
+                  <span class="method-name">SignupTest</span>
+                  <span class="parameters">(useralreadyexist,Sanath,test,sana@gmail.com,Sana@123,errormessage)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.DeleteContactTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="ConfirmationAlertappear">
+                  </a> <!-- ConfirmationAlertappear -->
+                  <span class="method-name">ConfirmationAlertappear</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="Userclickdelete">
+                  </a> <!-- Userclickdelete -->
+                  <span class="method-name">Userclickdelete</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.UIAndResponsivenessTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyToastOrSuccessMessageOnAddContact">
+                  </a> <!-- verifyToastOrSuccessMessageOnAddContact -->
+                  <span class="method-name">verifyToastOrSuccessMessageOnAddContact</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+        </div> <!-- panel Suite -->
+        <div panel-name="test-xml-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\Users\Bhoomika\eclipse-workspace\ContactManagement\testng.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;Suite&quot; guice-stage=&quot;DEVELOPMENT&quot;&gt;
+  &lt;listeners&gt;
+    &lt;listener class-name=&quot;utilities.ExtentListener&quot;/&gt;
+  &lt;/listeners&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Test&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;tests.SignUpTest2&quot;/&gt;
+      &lt;class name=&quot;tests.LoginTest2&quot;/&gt;
+      &lt;class name=&quot;tests.AddContactTest&quot;/&gt;
+      &lt;class name=&quot;tests.EditContactTest&quot;/&gt;
+      &lt;class name=&quot;tests.DeleteContactTest&quot;/&gt;
+      &lt;class name=&quot;tests.SessionAndNavigationTest&quot;/&gt;
+      &lt;class name=&quot;tests.InputValidationAndSecurityTest&quot;/&gt;
+      &lt;class name=&quot;tests.UIAndResponsivenessTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Test --&gt;
+&lt;/suite&gt; &lt;!-- Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Test (8 classes)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_Suite');
+function tableData_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(28);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'Duplicatecontactdetails')
+data.setCell(0, 2, 'tests.AddContactTest')
+data.setCell(0, 3, 35618);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'validdetails')
+data.setCell(1, 2, 'tests.AddContactTest')
+data.setCell(1, 3, 25296);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'verifyBackButtonAfterLogout')
+data.setCell(2, 2, 'tests.SessionAndNavigationTest')
+data.setCell(2, 3, 23054);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'LoginTest')
+data.setCell(3, 2, 'tests.LoginTest2')
+data.setCell(3, 3, 22031);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'verifyLoginRequiredForContactList')
+data.setCell(4, 2, 'tests.SessionAndNavigationTest')
+data.setCell(4, 3, 20906);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'Removelastnameduringedit')
+data.setCell(5, 2, 'tests.EditContactTest')
+data.setCell(5, 3, 15349);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'EditEmailAndPhone')
+data.setCell(6, 2, 'tests.EditContactTest')
+data.setCell(6, 3, 5635);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'verifyToastOrSuccessMessageOnAddContact')
+data.setCell(7, 2, 'tests.UIAndResponsivenessTest')
+data.setCell(7, 3, 5487);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'Alphanumaricinphonefield')
+data.setCell(8, 2, 'tests.AddContactTest')
+data.setCell(8, 3, 5323);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'missingrequiredfield')
+data.setCell(9, 2, 'tests.AddContactTest')
+data.setCell(9, 3, 5278);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'Formshouldresetfornewentry')
+data.setCell(10, 2, 'tests.AddContactTest')
+data.setCell(10, 3, 4728);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'Refreshpageafterdelete')
+data.setCell(11, 2, 'tests.DeleteContactTest')
+data.setCell(11, 3, 4677);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'logoutredirectTologinpage')
+data.setCell(12, 2, 'tests.SessionAndNavigationTest')
+data.setCell(12, 3, 4598);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'ConfirmationAlertappear')
+data.setCell(13, 2, 'tests.DeleteContactTest')
+data.setCell(13, 3, 4450);
+data.setCell(14, 0, 14)
+data.setCell(14, 1, 'verifyAlignmentOfFieldsOnAddContactForm')
+data.setCell(14, 2, 'tests.UIAndResponsivenessTest')
+data.setCell(14, 3, 4257);
+data.setCell(15, 0, 15)
+data.setCell(15, 1, 'Userclickdelete')
+data.setCell(15, 2, 'tests.DeleteContactTest')
+data.setCell(15, 3, 4248);
+data.setCell(16, 0, 16)
+data.setCell(16, 1, 'maxcharinfirstname')
+data.setCell(16, 2, 'tests.InputValidationAndSecurityTest')
+data.setCell(16, 3, 3435);
+data.setCell(17, 0, 17)
+data.setCell(17, 1, 'SignupTest')
+data.setCell(17, 2, 'tests.SignUpTest2')
+data.setCell(17, 3, 3032);
+data.setCell(18, 0, 18)
+data.setCell(18, 1, 'refreshthebrowser')
+data.setCell(18, 2, 'tests.SessionAndNavigationTest')
+data.setCell(18, 3, 2945);
+data.setCell(19, 0, 19)
+data.setCell(19, 1, 'verifyUnicodeAndEmojisInAddress')
+data.setCell(19, 2, 'tests.InputValidationAndSecurityTest')
+data.setCell(19, 3, 2807);
+data.setCell(20, 0, 20)
+data.setCell(20, 1, 'SignupTest')
+data.setCell(20, 2, 'tests.SignUpTest2')
+data.setCell(20, 3, 2795);
+data.setCell(21, 0, 21)
+data.setCell(21, 1, 'SignupTest')
+data.setCell(21, 2, 'tests.SignUpTest2')
+data.setCell(21, 3, 2529);
+data.setCell(22, 0, 22)
+data.setCell(22, 1, 'SignupTest')
+data.setCell(22, 2, 'tests.SignUpTest2')
+data.setCell(22, 3, 2505);
+data.setCell(23, 0, 23)
+data.setCell(23, 1, 'SignupTest')
+data.setCell(23, 2, 'tests.SignUpTest2')
+data.setCell(23, 3, 2396);
+data.setCell(24, 0, 24)
+data.setCell(24, 1, 'LoginTest')
+data.setCell(24, 2, 'tests.LoginTest2')
+data.setCell(24, 3, 1240);
+data.setCell(25, 0, 25)
+data.setCell(25, 1, 'LoginTest')
+data.setCell(25, 2, 'tests.LoginTest2')
+data.setCell(25, 3, 1145);
+data.setCell(26, 0, 26)
+data.setCell(26, 1, 'LoginTest')
+data.setCell(26, 2, 'tests.LoginTest2')
+data.setCell(26, 3, 1114);
+data.setCell(27, 0, 27)
+data.setCell(27, 1, 'LoginTest')
+data.setCell(27, 2, 'tests.LoginTest2')
+data.setCell(27, 3, 1107);
+window.suiteTableData['Suite']= { tableData: data, tableDiv: 'times-div-Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 3 minutes</span>
+              <div id="times-div-Suite">
+              </div> <!-- times-div-Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">14 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">tests.InputValidationAndSecurityTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">initiateExtentReport</span>
+                <br/>
+                <span class="ignored-method-name">closeReport</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">tests.SessionAndNavigationTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">closeReport</span>
+                <br/>
+                <span class="ignored-method-name">initiateExtentReport</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">tests.AddContactTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">closeReport</span>
+                <br/>
+                <span class="ignored-method-name">initiateExtentReport</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">tests.LoginTest2</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">initiateExtentReport</span>
+                <br/>
+                <span class="ignored-method-name">closeReport</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">tests.DeleteContactTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">initiateExtentReport</span>
+                <br/>
+                <span class="ignored-method-name">closeReport</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">tests.EditContactTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">initiateExtentReport</span>
+                <br/>
+                <span class="ignored-method-name">closeReport</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">tests.UIAndResponsivenessTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">closeReport</span>
+                <br/>
+                <span class="ignored-method-name">initiateExtentReport</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.SignUpTest2</div> <!-- chronological-class-name -->
+              <div class="configuration-suite before">
+                <span class="method-name">initiateExtentReport</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-suite before -->
+              <div class="configuration-method before">
+                <span class="method-name">browserlaunch(public void tests.SignUpTest2.SignupTest(java.lang.String,java.lang.String,java.lang.String,java.lan...)</span>
+                <span class="method-start">1438 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">SignupTest(validinputs, Siddarth, test, sidda@gmail.com, Sidda@123, Signup success)</span>
+                <span class="method-start">5382 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closebrowser</span>
+                <span class="method-start">8186 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">browserlaunch(public void tests.SignUpTest2.SignupTest(java.lang.String,java.lang.String,java.lang.String,java.lan...)</span>
+                <span class="method-start">8447 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">SignupTest(useralreadyexist, Sanath, test, sana@gmail.com, Sana@123, errormessage)</span>
+                <span class="method-start">11437 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closebrowser</span>
+                <span class="method-start">13942 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">browserlaunch(public void tests.SignUpTest2.SignupTest(java.lang.String,java.lang.String,java.lang.String,java.lan...)</span>
+                <span class="method-start">14173 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">SignupTest(blankfield, "", "", "", "", errormessage)</span>
+                <span class="method-start">17196 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closebrowser</span>
+                <span class="method-start">20232 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">browserlaunch(public void tests.SignUpTest2.SignupTest(java.lang.String,java.lang.String,java.lang.String,java.lan...)</span>
+                <span class="method-start">20650 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">SignupTest(confirmpasswordvalidation, Siddarth, test, sidda@gmail.com, Sidda@123, errormessage)</span>
+                <span class="method-start">23808 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closebrowser</span>
+                <span class="method-start">26220 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">browserlaunch(public void tests.SignUpTest2.SignupTest(java.lang.String,java.lang.String,java.lang.String,java.lan...)</span>
+                <span class="method-start">26563 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">SignupTest(emailvalidation, Siddarth, test, sidda@gmail, Sidda@123, errormessage)</span>
+                <span class="method-start">29743 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closebrowser</span>
+                <span class="method-start">32272 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.LoginTest2</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">browserlaunch(public void tests.LoginTest2.LoginTest(java.lang.String,java.lang.String,java.lang.String,java.lang....)</span>
+                <span class="method-start">32961 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">LoginTest(validcredentials, sana@gmail.com, Sana@123, Valid credentails : User is redirected to the contact li...)</span>
+                <span class="method-start">35905 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closebrowser</span>
+                <span class="method-start">57945 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">browserlaunch(public void tests.LoginTest2.LoginTest(java.lang.String,java.lang.String,java.lang.String,java.lang....)</span>
+                <span class="method-start">58324 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">LoginTest(incorrectpassword, sana@gmail.com, Sa@123, errormsg : An error message like "Incorrect email or pass...)</span>
+                <span class="method-start">62192 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closebrowser</span>
+                <span class="method-start">63432 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">browserlaunch(public void tests.LoginTest2.LoginTest(java.lang.String,java.lang.String,java.lang.String,java.lang....)</span>
+                <span class="method-start">63780 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">LoginTest(emptyfield, , , errormsg : Validation error message)</span>
+                <span class="method-start">66707 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closebrowser</span>
+                <span class="method-start">67831 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">browserlaunch(public void tests.LoginTest2.LoginTest(java.lang.String,java.lang.String,java.lang.String,java.lang....)</span>
+                <span class="method-start">68115 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">LoginTest(invalidemail, sana@sana, Sana@123, errormsg : Validation error message)</span>
+                <span class="method-start">71234 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closebrowser</span>
+                <span class="method-start">72382 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">browserlaunch(public void tests.LoginTest2.LoginTest(java.lang.String,java.lang.String,java.lang.String,java.lang....)</span>
+                <span class="method-start">72697 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">LoginTest(maskinput, *********, ********, errormsg : Validation error message)</span>
+                <span class="method-start">76027 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closebrowser</span>
+                <span class="method-start">77143 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.AddContactTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">browserlaunch(public void tests.AddContactTest.validdetails() throws java.lang.InterruptedException)</span>
+                <span class="method-start">77459 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">validdetails</span>
+                <span class="method-start">80947 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closebrowser</span>
+                <span class="method-start">106245 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">browserlaunch(public void tests.AddContactTest.missingrequiredfield() throws java.lang.InterruptedException)</span>
+                <span class="method-start">106654 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">missingrequiredfield</span>
+                <span class="method-start">110089 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closebrowser</span>
+                <span class="method-start">115370 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">browserlaunch(public void tests.AddContactTest.Alphanumaricinphonefield() throws java.lang.InterruptedException)</span>
+                <span class="method-start">115789 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">Alphanumaricinphonefield</span>
+                <span class="method-start">119032 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closebrowser</span>
+                <span class="method-start">124355 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">browserlaunch(public void tests.AddContactTest.Duplicatecontactdetails() throws java.lang.InterruptedException)</span>
+                <span class="method-start">124792 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">Duplicatecontactdetails</span>
+                <span class="method-start">127831 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closebrowser</span>
+                <span class="method-start">163470 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">browserlaunch(public void tests.AddContactTest.Formshouldresetfornewentry() throws java.lang.InterruptedException)</span>
+                <span class="method-start">163907 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">Formshouldresetfornewentry</span>
+                <span class="method-start">167372 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closebrowser</span>
+                <span class="method-start">172110 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.EditContactTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">browserlaunch(public void tests.EditContactTest.EditEmailAndPhone() throws java.lang.InterruptedException)</span>
+                <span class="method-start">174009 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">EditEmailAndPhone</span>
+                <span class="method-start">177016 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closebrowser</span>
+                <span class="method-start">182659 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">browserlaunch(public void tests.EditContactTest.Removelastnameduringedit())</span>
+                <span class="method-start">182921 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">Removelastnameduringedit</span>
+                <span class="method-start">186024 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closebrowser</span>
+                <span class="method-start">201382 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.DeleteContactTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">browserlaunch(public void tests.DeleteContactTest.Userclickdelete())</span>
+                <span class="method-start">201829 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">Userclickdelete</span>
+                <span class="method-start">204855 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closebrowser</span>
+                <span class="method-start">209103 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">browserlaunch(public void tests.DeleteContactTest.ConfirmationAlertappear())</span>
+                <span class="method-start">209417 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">ConfirmationAlertappear</span>
+                <span class="method-start">212647 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closebrowser</span>
+                <span class="method-start">217097 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">browserlaunch(public void tests.DeleteContactTest.Refreshpageafterdelete())</span>
+                <span class="method-start">217411 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">Refreshpageafterdelete</span>
+                <span class="method-start">220646 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closebrowser</span>
+                <span class="method-start">225325 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.SessionAndNavigationTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">browserlaunch(public void tests.SessionAndNavigationTest.logoutredirectTologinpage())</span>
+                <span class="method-start">225656 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">logoutredirectTologinpage</span>
+                <span class="method-start">229095 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closebrowser</span>
+                <span class="method-start">233696 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">browserlaunch(public void tests.SessionAndNavigationTest.refreshthebrowser() throws java.lang.InterruptedException)</span>
+                <span class="method-start">233976 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">refreshthebrowser</span>
+                <span class="method-start">236897 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closebrowser</span>
+                <span class="method-start">239846 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">browserlaunch(public void tests.SessionAndNavigationTest.verifyLoginRequiredForContactList())</span>
+                <span class="method-start">240191 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">verifyLoginRequiredForContactList</span>
+                <span class="method-start">243158 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closebrowser</span>
+                <span class="method-start">264072 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">browserlaunch(public void tests.SessionAndNavigationTest.verifyBackButtonAfterLogout())</span>
+                <span class="method-start">264471 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">verifyBackButtonAfterLogout</span>
+                <span class="method-start">268351 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closebrowser</span>
+                <span class="method-start">291411 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.InputValidationAndSecurityTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">browserlaunch(public void tests.InputValidationAndSecurityTest.maxcharinfirstname())</span>
+                <span class="method-start">291860 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">maxcharinfirstname</span>
+                <span class="method-start">294970 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closebrowser</span>
+                <span class="method-start">298405 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">browserlaunch(public void tests.InputValidationAndSecurityTest.verifyUnicodeAndEmojisInAddress())</span>
+                <span class="method-start">298771 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">verifyUnicodeAndEmojisInAddress</span>
+                <span class="method-start">301876 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closebrowser</span>
+                <span class="method-start">304683 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.UIAndResponsivenessTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">browserlaunch(public void tests.UIAndResponsivenessTest.verifyAlignmentOfFieldsOnAddContactForm())</span>
+                <span class="method-start">305038 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">verifyAlignmentOfFieldsOnAddContactForm</span>
+                <span class="method-start">307986 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closebrowser</span>
+                <span class="method-start">312259 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">browserlaunch(public void tests.UIAndResponsivenessTest.verifyToastOrSuccessMessageOnAddContact())</span>
+                <span class="method-start">312559 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyToastOrSuccessMessageOnAddContact</span>
+                <span class="method-start">315752 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closebrowser</span>
+                <span class="method-start">321239 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.SignUpTest2</div> <!-- chronological-class-name -->
+              <div class="configuration-suite after">
+                <span class="method-name">closeReport</span>
+                <span class="method-start">321721 ms</span>
+              </div> <!-- configuration-suite after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>
